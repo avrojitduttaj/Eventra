@@ -10,7 +10,7 @@ import {
   Moon,
   MousePointer,
   Bell,
-  PlusCircle,
+  // PlusCircle,
   LayoutDashboard,
 } from "lucide-react";
 import { useNotification } from "../../context/NotificationContext";
@@ -118,7 +118,7 @@ const MobileDrawer = ({
         }`}
       >
         {/* Header */}
-        <div className="sticky top-0 z-10 flex min-h-[64px] items-center justify-between gap-3 border-b border-border bg-navbar px-4 py-3">
+        <div className="sticky top-0 z-10 flex min-h-16 items-center justify-between gap-3 border-b border-border bg-navbar px-4 py-3">
           <div className="flex min-w-0 items-center gap-2">
             <div className="flex h-9 w-9 shrink-0 items-center justify-center overflow-hidden rounded-xl bg-card-bg p-1 ring-1 ring-border">
               <img
@@ -136,7 +136,7 @@ const MobileDrawer = ({
             type="button"
             onClick={closeMenu}
             aria-label="Close navigation menu"
-            className="inline-flex min-h-[44px] min-w-[44px] items-center justify-center rounded-xl px-3 text-xl font-semibold text-text-light transition-colors hover:bg-bg-secondary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+            className="inline-flex min-h-11 min-w-11 items-center justify-center rounded-xl px-3 text-xl font-semibold text-text-light transition-colors hover:bg-bg-secondary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary"
           >
             <span aria-hidden="true">X</span>
           </button>
@@ -160,7 +160,7 @@ const MobileDrawer = ({
                 <Link
                   to="/dashboard"
                   onClick={closeMenu}
-                  className={`flex min-h-[48px] w-full items-center gap-3 rounded-lg border-l-4 px-3 py-2.5 text-sm font-medium transition-all duration-200 ${
+                  className={`flex min-h-12 w-full items-center gap-3 rounded-lg border-l-4 px-3 py-2.5 text-sm font-medium transition-all duration-200 ${
                     isActive("/dashboard")
                       ? "border-primary bg-bg-secondary text-text font-semibold"
                       : "border-transparent text-text-light hover:bg-bg hover:text-text"
@@ -172,7 +172,7 @@ const MobileDrawer = ({
                 <Link
                   to="/dashboard/profile"
                   onClick={closeMenu}
-                  className={`flex min-h-[48px] w-full items-center gap-3 rounded-lg border-l-4 px-3 py-2.5 text-sm font-medium transition-all duration-200 ${
+                  className={`flex min-h-12 w-full items-center gap-3 rounded-lg border-l-4 px-3 py-2.5 text-sm font-medium transition-all duration-200 ${
                     isActive("/dashboard/profile")
                       ? "border-primary bg-bg-secondary text-text font-semibold"
                       : "border-transparent text-text-light hover:bg-bg hover:text-text"
@@ -185,7 +185,7 @@ const MobileDrawer = ({
                 <Link
                   to="/notifications"
                   onClick={closeMenu}
-                  className={`flex min-h-[48px] w-full items-center gap-3 rounded-lg border-l-4 px-3 py-2.5 text-sm font-medium transition-all duration-200 ${
+                  className={`flex min-h-12 w-full items-center gap-3 rounded-lg border-l-4 px-3 py-2.5 text-sm font-medium transition-all duration-200 ${
                     isActive("/notifications")
                       ? "border-primary bg-bg-secondary text-text font-semibold"
                       : "border-transparent text-text-light hover:bg-bg hover:text-text"
@@ -203,7 +203,7 @@ const MobileDrawer = ({
                 <Link
                   to="/about"
                   onClick={closeMenu}
-                  className={`flex min-h-[48px] w-full items-center gap-3 rounded-lg border-l-4 px-3 py-2.5 text-sm font-medium transition-all duration-200 ${
+                  className={`flex min-h-12 w-full items-center gap-3 rounded-lg border-l-4 px-3 py-2.5 text-sm font-medium transition-all duration-200 ${
                     isActive("/about")
                       ? "border-primary bg-bg-secondary text-text font-semibold"
                       : "border-transparent text-text-light hover:bg-bg hover:text-text"
@@ -219,7 +219,7 @@ const MobileDrawer = ({
                     logout();
                     closeMenu();
                   }}
-                  className="flex min-h-[48px] w-full items-center gap-3 rounded-lg border-l-4 border-transparent px-3 py-2.5 text-sm font-medium text-red-500 hover:bg-bg hover:text-red-600 transition-all"
+                  className="flex min-h-12 w-full items-center gap-3 rounded-lg border-l-4 border-transparent px-3 py-2.5 text-sm font-medium text-red-500 hover:bg-bg hover:text-red-600 transition-all"
                 >
                   <LogIn className="w-5 h-5" />
                   {t("nav.signOut")}
@@ -230,7 +230,7 @@ const MobileDrawer = ({
                 <Link
                   to="/about"
                   onClick={closeMenu}
-                  className={`flex min-h-[48px] w-full items-center gap-3 rounded-lg border-l-4 px-3 py-2.5 text-sm font-medium transition-all duration-200 ${
+                  className={`flex min-h-12 w-full items-center gap-3 rounded-lg border-l-4 px-3 py-2.5 text-sm font-medium transition-all duration-200 ${
                     isActive("/about")
                       ? "border-primary text-text font-semibold"
                       : "border-transparent text-text-light hover:text-text"
@@ -242,7 +242,7 @@ const MobileDrawer = ({
                 <Link
                   to="/faq"
                   onClick={closeMenu}
-                  className={`flex min-h-[48px] w-full items-center gap-3 rounded-lg border-l-4 px-3 py-2.5 text-sm font-medium transition-all duration-200 ${
+                  className={`flex min-h-12 w-full items-center gap-3 rounded-lg border-l-4 px-3 py-2.5 text-sm font-medium transition-all duration-200 ${
                     isActive("/faq")
                       ? "border-primary text-text font-semibold"
                       : "border-transparent text-text-light hover:text-text"
@@ -254,7 +254,7 @@ const MobileDrawer = ({
                 <Link
                   to="/login"
                   onClick={closeMenu}
-                  className={`flex min-h-[48px] w-full items-center gap-3 rounded-lg border-l-4 px-3 py-2.5 text-sm font-medium transition-all duration-200 ${
+                  className={`flex min-h-12 w-full items-center gap-3 rounded-lg border-l-4 px-3 py-2.5 text-sm font-medium transition-all duration-200 ${
                     isActive("/login")
                       ? "border-primary text-text font-semibold"
                       : "border-transparent text-text-light hover:text-text"
@@ -266,7 +266,7 @@ const MobileDrawer = ({
                 <Link
                   to="/signup"
                   onClick={closeMenu}
-                  className={`flex min-h-[48px] w-full items-center gap-3 rounded-lg border-l-4 px-3 py-2.5 text-sm font-medium transition-all duration-200 ${
+                  className={`flex min-h-12 w-full items-center gap-3 rounded-lg border-l-4 px-3 py-2.5 text-sm font-medium transition-all duration-200 ${
                     isActive("/signup")
                       ? "border-primary text-text font-semibold"
                       : "border-transparent text-text-light hover:text-text"
