@@ -51,10 +51,16 @@ const sanitizeValue = (value) => {
 
 export const safeSet = (key, value, useSession = false) => {
   try {
+    if (!ALLOWED_KEYS.includes(key)) {
+      console.warn(`[SecureStorage] Key "${key}" is not in the allowed list.`);
+      return false;
+    }
+
     if (isSensitiveKey(key)) {
       console.warn(`[SecureStorage] Blocked storing sensitive key: "${key}"`);
       return false;
     }
+
     const storage = useSession ? sessionStorage : localStorage;
     storage.setItem(key, sanitizeValue(value));
     return true;
